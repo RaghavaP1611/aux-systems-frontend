@@ -1,0 +1,89 @@
+.home-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* White card in middle */
+.vision-mission-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 30px 26px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  margin-bottom: 35px;
+}
+
+.vision-mission-card h2 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 22px;
+}
+
+.vision-mission-card p {
+  margin-top: 0;
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
+
+/* Dark highlight strip */
+.highlight-strip {
+  background: #111;
+  color: #fff;
+  border-radius: 10px;
+  padding: 18px 20px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.highlight-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1 1 260px;
+}
+
+.highlight-number {
+  background: #ff9800;
+  color: #000;
+  font-weight: 700;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 18px;
+}
+
+.highlight-content h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+.highlight-content p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Home page responsive layout */
+@media (max-width: 900px) {
+  .home-wrapper {
+    padding: 0 12px;
+  }
+
+  .vision-mission-card {
+    padding: 22px 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .vision-mission-card h2 {
+    font-size: 20px;
+  }
+
+  .highlight-strip {
+    flex-direction: column;
+  }
+
+  .highlight-card {
+    flex: 1 1 auto;
+  }
+}

@@ -1,0 +1,81 @@
+<div class="contact-page">
+  <h2>GENERAL INQUIRIES OR FEEDBACK:</h2>
+
+  <div class="contact-layout">
+    <!-- LEFT: FORM -->
+    <form
+      #contactForm="ngForm"
+      (ngSubmit)="onSubmit(contactForm)"
+      class="contact-form"
+    >
+      <div class="form-row">
+        <label for="name">Name:</label>
+        <input
+          id="name"
+          type="text"
+          name="name"
+          [(ngModel)]="name"
+          required
+        />
+      </div>
+
+      <div class="form-row">
+        <label for="email">Email:</label>
+        <input
+          id="email"
+          type="email"
+          name="email"
+          [(ngModel)]="email"
+          required
+        />
+      </div>
+
+      <div class="form-row">
+        <label for="mobile">Mobile:</label>
+        <input
+          id="mobile"
+          type="text"
+          name="mobile"
+          [(ngModel)]="mobile"
+        />
+      </div>
+
+      <div class="form-row">
+        <label for="message">Message:</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="7"
+          [(ngModel)]="message"
+          required
+        ></textarea>
+      </div>
+
+      <div class="button-row">
+        <button
+          type="button"
+          class="btn secondary"
+          (click)="onClear(contactForm)"
+          [disabled]="isSubmitting"
+        >
+          Clear
+        </button>
+        <button
+          type="submit"
+          class="btn primary"
+          [disabled]="isSubmitting"
+        >
+          {{ isSubmitting ? 'Sending...' : 'Send' }}
+        </button>
+      </div>
+
+      <div class="messages">
+        <p class="success" *ngIf="successMessage">{{ successMessage }}</p>
+        <p class="error" *ngIf="errorMessage">{{ errorMessage }}</p>
+      </div>
+    </form>
+
+    <!-- RIGHT SIDE (your existing contact info & map can stay here) -->
+    <!-- Keep whatever you already built for address + map -->
+  </div>
+</div>

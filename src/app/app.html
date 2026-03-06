@@ -1,0 +1,105 @@
+<!-- src/app/app.html -->
+<div class="page-wrapper">
+  <!-- HEADER -->
+  <header class="main-header">
+    <div class="header-top">
+     <!-- Logo area -->
+<div class="logo-area">
+  <img
+    src="https://www.auxsystems.com/images/Bright_logo.png"
+    alt="Aux Systems Logo"
+    class="logo-image"
+  />
+</div>
+
+      <!-- Login form (visual only) -->
+     <div class="login-box">
+  <div class="login-row">
+    <label>Email</label>
+    <input
+      type="email"
+      [(ngModel)]="loginEmail"
+      placeholder="you@example.com"
+    />
+  </div>
+
+  <div class="login-row">
+    <label>Password</label>
+    <input
+      type="password"
+      [(ngModel)]="loginPassword"
+      placeholder="••••••••"
+    />
+  </div>
+
+  <div class="login-actions">
+    <button class="login-btn" (click)="onLogin()" [disabled]="isLoggingIn">
+      {{ isLoggingIn ? 'Logging in...' : 'Login' }}
+    </button>
+
+    <button class="signup-btn" (click)="onSignup()">
+      Sign Up
+    </button>
+  </div>
+</div>
+
+<!-- Optional: show error or logged-in status -->
+<div *ngIf="loginError" style="color: #ffdddd; font-size: 12px; margin-top: 4px;">
+  {{ loginError }}
+</div>
+<div *ngIf="loggedInUserEmail" style="color: #d0ffd0; font-size: 12px; margin-top: 4px;">
+  Logged in as {{ loggedInUserEmail }}
+</div>
+
+
+      <!-- Search bar -->
+      <div class="search-box">
+        <input type="text" placeholder="Type keyword here" />
+        <button type="button">🔍</button>
+      </div>
+    </div>
+
+    <!-- NAVBAR TABS -->
+    <div class="nav-tabs-wrapper">
+      <app-navbar></app-navbar>
+    </div>
+  </header>
+
+  <!-- CONTENT -->
+  <main class="content-area">
+    <router-outlet></router-outlet>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="footer-top">
+      <div class="footer-col">
+        <h4>Address:</h4>
+        <p>5155 Route 9W<br />Newburgh, New York 12550</p>
+        <p>
+          <strong>Office:</strong> (559) 869-8728<br />
+          <strong>FAX:</strong> (845) 562-0453
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow Us:</h4>
+        <p>Facebook</p>
+        <p>Twitter</p>
+        <p>LinkedIn</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Why Us:</h4>
+        <p>• We respect your time</p>
+        <p>• We care about your future</p>
+        <p>• We focus on long-term partnerships</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© {{ currentYear }} Aux Systems Inc.</span>
+      <span>Bridging Systems for Tomorrow</span>
+    </div>
+  </footer>
+</div>

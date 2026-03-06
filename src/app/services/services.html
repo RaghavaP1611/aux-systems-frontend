@@ -1,0 +1,11 @@
+<div class="services-page">
+  <h2>Our Services</h2>
+
+  <section class="service-block" *ngFor="let s of services">
+    <h3>{{ s.title }}</h3>
+
+    <p *ngFor="let line of s.paragraphs">
+      {{ line }}
+    </p>
+  </section>
+</div>

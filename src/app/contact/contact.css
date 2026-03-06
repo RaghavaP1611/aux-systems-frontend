@@ -1,0 +1,142 @@
+.contact-page {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 12px;
+  font-family: inherit;
+}
+
+.contact-page h2 {
+  margin-bottom: 18px;
+  font-size: 20px;
+  text-transform: uppercase;
+}
+
+.contact-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+/* LEFT: FORM */
+.contact-form {
+  border: 1px solid #aaa;
+  padding: 18px;
+  width: 68%;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  margin-bottom: 14px;
+}
+
+.form-row label {
+  padding-top: 6px;
+  font-size: 14px;
+}
+
+.form-row input,
+.form-row textarea {
+  border: 1px solid #777;
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 3px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding-top: 10px;
+}
+
+.btn {
+  width: 90px;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  color: #fff;
+  background: linear-gradient(to bottom, #444, #000);
+}
+
+/* RIGHT: CONTACT CARD */
+.contact-card {
+  width: 30%;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  padding: 20px;
+  background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-card h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+.contact-card p {
+  margin: 0 0 10px;
+  font-size: 14px;
+}
+
+.map-container {
+  border-radius: 8px;
+  overflow: hidden;
+  width: 100%;
+}
+/* Contact page responsive layout */
+@media (max-width: 900px) {
+  .contact-page {
+    max-width: 100%;
+    padding: 24px 16px;
+  }
+
+  .contact-layout {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .contact-form,
+  .contact-card {
+    width: 100%;
+  }
+
+  .contact-card {
+    margin-top: 8px;
+  }
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 80px 1fr;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 14px;
+  }
+}
+.messages {
+  margin-top: 12px;
+}
+
+.success {
+  color: #1b5e20;
+  font-size: 13px;
+}
+
+.error {
+  color: #b71c1c;
+  font-size: 13px;
+}

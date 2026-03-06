@@ -1,0 +1,47 @@
+.services-page {
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+.services-page > h2 {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.service-block {
+  margin-bottom: 40px;
+}
+
+.service-block h3 {
+  margin-bottom: 8px;
+}
+
+.service-block p {
+  margin: 4px 0;
+  line-height: 1.4;
+}
+/* Services page responsiveness */
+@media (max-width: 900px) {
+  .services-page,
+  .services-section {
+    max-width: 100%;
+    padding: 24px 16px;
+  }
+
+  .services-page h2,
+  .services-section h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .services-page p,
+  .services-section p {
+    font-size: 14px;
+  }
+
+  .services-page h3,
+  .services-section h3 {
+    font-size: 18px;
+  }
+}

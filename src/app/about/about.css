@@ -1,0 +1,46 @@
+.about-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 16px;
+  line-height: 1.6;
+}
+
+.about-page h2 {
+  margin-bottom: 16px;
+  font-size: 28px;
+  color: #222;
+}
+
+.about-paragraphs p {
+  margin-bottom: 16px;
+  text-align: justify;
+}
+
+.expertise-heading {
+  margin-top: 40px;
+  margin-bottom: 12px;
+  font-size: 26px;
+  color: #222;
+}
+
+.expertise-list {
+  padding-left: 24px;
+  margin-top: 10px;
+}
+
+.expertise-list li {
+  margin-bottom: 8px;
+}
+/* About page responsive */
+@media (max-width: 900px) {
+  .about-page {
+    max-width: 100%;
+    padding: 24px 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-paragraphs p {
+    text-indent: 0;
+  }
+}

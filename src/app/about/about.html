@@ -1,0 +1,19 @@
+<div class="about-page">
+  <h2>{{ aboutTitle }}</h2>
+
+  <div class="about-paragraphs">
+    <p *ngFor="let p of aboutParagraphs">
+      {{ p }}
+    </p>
+  </div>
+
+  <h2 class="expertise-heading">
+    {{ expertiseTitle }}
+  </h2>
+
+  <ul class="expertise-list">
+    <li *ngFor="let item of expertiseItems">
+      {{ item }}
+    </li>
+  </ul>
+</div>

@@ -1,0 +1,24 @@
+# Node / Angular
+node_modules/
+dist/
+.angular/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
+
+# Python (keep in case backend files exist)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+lambda_build/
+*.zip
